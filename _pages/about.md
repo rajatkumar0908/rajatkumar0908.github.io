@@ -2,16 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Technology policy · Innovation · AI governance
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>London, United Kingdom</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +20,15 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I work where technology, policy and innovation meet. For more than twelve years I have helped governments, international organisations, foundations and companies across Asia, Europe and Africa make sense of digital change, from innovation ecosystems and digital rights to AI governance and the infrastructure behind it.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/publications/) automatically.
+I am currently **Fractional Head of Policy & Research at an AI infrastructure startup**, where I lead research for a data centre site intelligence tool that brings 525 datasets into a single, coordinate-based feasibility assessment. I am also a **Fellow at the [Portulans Institute](https://portulansinstitute.org/)**, where I contribute to the [Network Readiness Index](https://networkreadinessindex.org/) and the [Global Talent Competitiveness Index](https://www.insead.edu/global-talent-competitiveness-index), and I am developing a Data Center Planning Index for the World Government Summit 2027.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before that, I spent five years leading the digital transformation portfolio of the Friedrich Naumann Foundation for Freedom across India, Pakistan, Bangladesh and Sri Lanka. For the International Telecommunication Union I designed a Digital Transformation Accelerator for South Africa and led ICT innovation ecosystem assessments of Thailand and Kenya. Earlier, at the Digital Empowerment Foundation in New Delhi, I co-led research and advocacy on digital rights and network neutrality.
+
+I hold an MA in Innovation Management from Central Saint Martins, University of the Arts London, where my thesis examined regulatory sandboxes and AI governance in the UK and EU. I also hold an MA in Sustainable Development and a BA in Applied Psychology, and I am studying for an e-MBA in Strategy & AI at Porto Business School.
+
+Across all of this, I have found that framing a problem well is often worth more than collecting more data. I enjoy turning complex technical, regulatory and social evidence into analysis that people can act on.

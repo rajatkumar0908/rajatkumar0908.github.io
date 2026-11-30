@@ -1,189 +1,170 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
+  name: Rajat Kumar
+  label: Technology policy, innovation and AI governance
+  email: rajatkumar0908@gmail.com
+  website: https://www.rajat-kumar.com
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    city: London
+    region: United Kingdom
+  summary: >-
+    Innovation, digital transformation and policy specialist with 12+ years of international experience spanning technology policy,
+    innovation ecosystems, global benchmarking, applied research and programme leadership across Asia, Europe and Africa.
+    Currently leading policy and research for an AI infrastructure venture and serving as a Fellow at the Portulans Institute,
+    with research contributions to the Network Readiness Index and the Global Talent Competitiveness Index.
+    Experienced in translating complex technology, regulatory and socioeconomic evidence into strategy, policy frameworks and decision-ready analysis.
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: AI infrastructure startup
+        position: Fractional Head of Policy & Research
+        location: Seattle (remote)
+        start_date: 2026-05-01
         highlights:
-          - Relativity
-          - Description 2.
+          - Lead the research function for a data centre site intelligence tool providing end-to-end, coordinate-native feasibility assessments for AI infrastructure siting.
+          - Designed the research methodology and evidence framework underpinning the product, integrating 525 datasets into a single assessment pipeline.
+          - Translate fragmented regulatory, resource and infrastructure landscapes into decision-ready analysis for developers and operators.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Portulans Institute
+        position: Fellow
+        location: Washington, DC (remote)
+        url: https://portulansinstitute.org/
+        start_date: 2024-08-01
         highlights:
-          - Description 1.
-          - Description 2.
+          - Co-authored the thematic chapter "Building a Digital Tomorrow - Public-Private Partnerships for Digital Readiness" for the Network Readiness Index 2024 and authored the report's "Key Results of NRI 2024" analysis.
+          - Authored the "Detailed Results" chapter of the Global Talent Competitiveness Index 2025, analysing comparative performance across countries, regions and income groups.
+          - Developing a Data Center Planning Index for presentation at the World Government Summit 2027.
+          - Designing a postgraduate curriculum translating findings from the Network Readiness Index and Global Innovation Index into applied learning on digital policy, innovation and competitiveness.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Foundation for Advancing Science and Technology in India
+        position: Consultant (short-term research assignment)
+        location: New Delhi (remote)
+        date: 2023-03-01
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Authored case studies exploring ways to increase corporate spending on R&D in India.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: International Telecommunication Union
+        position: Digital Innovation Research Consultant
+        location: Geneva (remote)
+        start_date: 2022-10-01
+        end_date: 2023-01-31
+        highlights:
+          - Led the design of a Digital Transformation Accelerator in South Africa, aligning ITU frameworks with national innovation priorities and engaging government, private sector and ecosystem actors.
+          - Produced strategic recommendations on innovation policy and ecosystem support mechanisms, feeding into ITU's broader digital development agenda.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Friedrich Naumann Foundation for Freedom
+        position: Programme Manager, Digital Transformation
+        location: New Delhi
+        start_date: 2017-05-01
+        end_date: 2022-05-31
+        highlights:
+          - Led a regional digital transformation portfolio on data governance, digital rights, innovation and sustainable urbanisation across India, Pakistan, Bangladesh and Sri Lanka.
+          - Advised partners on digital policy reforms and governance, contributing to multi-country initiatives on digital rights and open, competitive digital markets.
+          - Managed annual budgets of more than €120,000 with 98% compliance, overseeing fund allocation, use and end-to-end programme administration.
+          - Conceived and delivered regional programmes, policy dialogues and stakeholder initiatives involving government, civil society, academia and the private sector.
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - company: International Telecommunication Union
+        position: Lead Research Consultant
+        location: Geneva (remote)
+        start_date: 2016-09-01
+        end_date: 2017-04-30
+        highlights:
+          - Led the ICT Innovation Ecosystem Assessments of Thailand and Kenya, and authored and compiled chapters for both final reports.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - company: Digital Empowerment Foundation
+        position: Senior Officer, Research, Advocacy & Innovation
+        location: New Delhi
+        start_date: 2014-12-01
+        end_date: 2017-05-31
+        highlights:
+          - Co-led a multidisciplinary research, advocacy and innovation team, mentoring junior staff and leading high-level stakeholder dialogues across government, academia and international organisations.
+          - Led research and training under the EU-funded IMPACT project on the intersection of the internet and civil and political rights.
+          - Co-authored the "Digital Exclusion" chapter of the India Exclusion Report 2016 (Centre for Equity Studies) and "Mobile Phone - A Public Tool" (UNICEF India).
+          - Co-led network neutrality advocacy, including Parliamentary depositions and public forums.
+          - Designed and delivered training on ICT4D, network neutrality and digital security for government scientists and human rights organisations.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - company: National Association of Software and Service Companies (NASSCOM)
+        position: Research Assistant
+        location: New Delhi
+        start_date: 2014-06-01
+        end_date: 2014-12-31
+        highlights:
+          - Co-authored national policy submissions (Pre- and Post-Budget 2014, Defence Procurement Policy 2015) and developed working papers on the digital economy, IPR and ICTs for ADB programmes.
+
+      - company: Indian Institute for Human Settlements
+        position: Research Assistant
+        location: Bangalore
+        start_date: 2012-07-01
+        end_date: 2013-08-31
+        highlights:
+          - Supported teaching on project management and PPPs in urban services, and contributed research to the "Exclusion from Adequate Housing" chapter of the India Exclusion Report 2013-14.
+
+      - company: eLab, INSEAD
+        position: Research Intern
+        location: Fontainebleau
+        start_date: 2011-11-01
+        end_date: 2012-06-30
+        highlights:
+          - Conducted research for my postgraduate thesis and contributed to the preparation of the Global Innovation Index 2013.
+
+      - company: Alcatel-Lucent
+        position: Intern, Market & Consumer Insight
+        location: Paris and New Delhi
+        start_date: 2011-11-01
+        end_date: 2012-05-31
+        highlights:
+          - Led research on ICT adoption and neo-urbanisation trends in India as the India representative for the Market & Consumer Insight team.
+
+    Education:
+      - institution: Porto Business School
+        location: Porto, Portugal
+        area: Strategy & AI
+        studyType: e-MBA
+        highlights:
+          - In progress.
+
+      - institution: Central Saint Martins, University of the Arts London
+        location: London
+        area: Innovation Management
+        studyType: MA
+        date: 2025-06-30
+        highlights:
+          - Distinction.
+          - Thesis - "Experimenting with Risk - Regulatory Sandboxes and AI Governance in the UK and EU".
+          - Finalist, 2024 Service Design Challenge (IKEA sustainability theme).
+
+      - institution: TERI School of Advanced Studies
+        location: New Delhi
+        area: Sustainable Development
+        studyType: MA
+        date: 2012-06-30
+        highlights:
+          - Distinction.
+          - Thesis - "Policy Framework for ICTs for Poverty Alleviation".
+
+      - institution: Amity University
+        location: Noida
+        area: Applied Psychology
+        studyType: BA
+        date: 2010-06-30
+
+    Teaching and Research Support:
+      - bullet: "**Central Saint Martins, University of the Arts London** - mentored MA Innovation Management Year 2 students in research surgeries, and supported the redesign and delivery of an academic debate for Year 1 students."
+      - bullet: "**Digital Empowerment Foundation** - designed and delivered training on ICT4D, network neutrality and digital security for government scientists and human rights organisations."
+      - bullet: "**Indian Institute for Human Settlements** - supported teaching on project management and public-private partnerships in urban services."
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Policy & Strategy
+        icon: fa-solid fa-landmark
+        keywords: "Digital policy, AI governance, technology regulation, innovation policy, government affairs"
+      - name: Research & Analytics
+        icon: fa-solid fa-chart-line
+        keywords: "Cross-country benchmarking, index development, policy research, qualitative research, evidence synthesis"
+      - name: Innovation
+        icon: fa-solid fa-lightbulb
+        keywords: "Innovation ecosystems, design thinking, foresight, service design, digital transformation"
+      - name: Leadership
+        icon: fa-solid fa-people-group
+        keywords: "Programme design, stakeholder engagement, curriculum development, research leadership, budget management"
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Selected Publications:
+      - bullet: "See the [publications page](/publications/) for global indices, book chapters, policy submissions and articles."
